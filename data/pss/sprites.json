@@ -359919,6 +359919,325 @@
       "SpriteKey": "BPInfoPanel_BP38"
     }
   },
+  "34513": {
+    "_attrs": {
+      "SpriteId": "34513",
+      "ImageFileId": "10967",
+      "X": "0",
+      "Y": "0",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_1"
+    }
+  },
+  "34514": {
+    "_attrs": {
+      "SpriteId": "34514",
+      "ImageFileId": "10967",
+      "X": "75",
+      "Y": "0",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_2"
+    }
+  },
+  "34515": {
+    "_attrs": {
+      "SpriteId": "34515",
+      "ImageFileId": "10967",
+      "X": "150",
+      "Y": "0",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_3"
+    }
+  },
+  "34516": {
+    "_attrs": {
+      "SpriteId": "34516",
+      "ImageFileId": "10967",
+      "X": "225",
+      "Y": "0",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_4"
+    }
+  },
+  "34517": {
+    "_attrs": {
+      "SpriteId": "34517",
+      "ImageFileId": "10967",
+      "X": "300",
+      "Y": "0",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_5"
+    }
+  },
+  "34518": {
+    "_attrs": {
+      "SpriteId": "34518",
+      "ImageFileId": "10967",
+      "X": "375",
+      "Y": "0",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_6"
+    }
+  },
+  "34519": {
+    "_attrs": {
+      "SpriteId": "34519",
+      "ImageFileId": "10967",
+      "X": "0",
+      "Y": "50",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_7"
+    }
+  },
+  "34520": {
+    "_attrs": {
+      "SpriteId": "34520",
+      "ImageFileId": "10967",
+      "X": "75",
+      "Y": "50",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_8"
+    }
+  },
+  "34521": {
+    "_attrs": {
+      "SpriteId": "34521",
+      "ImageFileId": "10967",
+      "X": "150",
+      "Y": "50",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_9"
+    }
+  },
+  "34522": {
+    "_attrs": {
+      "SpriteId": "34522",
+      "ImageFileId": "10967",
+      "X": "225",
+      "Y": "50",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_10"
+    }
+  },
+  "34523": {
+    "_attrs": {
+      "SpriteId": "34523",
+      "ImageFileId": "10967",
+      "X": "300",
+      "Y": "50",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_11"
+    }
+  },
+  "34524": {
+    "_attrs": {
+      "SpriteId": "34524",
+      "ImageFileId": "10967",
+      "X": "375",
+      "Y": "50",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_12"
+    }
+  },
+  "34525": {
+    "_attrs": {
+      "SpriteId": "34525",
+      "ImageFileId": "10967",
+      "X": "0",
+      "Y": "100",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_13"
+    }
+  },
+  "34526": {
+    "_attrs": {
+      "SpriteId": "34526",
+      "ImageFileId": "10967",
+      "X": "75",
+      "Y": "100",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_14"
+    }
+  },
+  "34527": {
+    "_attrs": {
+      "SpriteId": "34527",
+      "ImageFileId": "10967",
+      "X": "150",
+      "Y": "100",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_15"
+    }
+  },
+  "34528": {
+    "_attrs": {
+      "SpriteId": "34528",
+      "ImageFileId": "10967",
+      "X": "225",
+      "Y": "100",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_16"
+    }
+  },
+  "34529": {
+    "_attrs": {
+      "SpriteId": "34529",
+      "ImageFileId": "10967",
+      "X": "300",
+      "Y": "100",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_17"
+    }
+  },
+  "34530": {
+    "_attrs": {
+      "SpriteId": "34530",
+      "ImageFileId": "10967",
+      "X": "375",
+      "Y": "100",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_18"
+    }
+  },
+  "34531": {
+    "_attrs": {
+      "SpriteId": "34531",
+      "ImageFileId": "10967",
+      "X": "0",
+      "Y": "150",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_19"
+    }
+  },
+  "34532": {
+    "_attrs": {
+      "SpriteId": "34532",
+      "ImageFileId": "10967",
+      "X": "75",
+      "Y": "150",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_20"
+    }
+  },
+  "34533": {
+    "_attrs": {
+      "SpriteId": "34533",
+      "ImageFileId": "10967",
+      "X": "150",
+      "Y": "150",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_21"
+    }
+  },
+  "34534": {
+    "_attrs": {
+      "SpriteId": "34534",
+      "ImageFileId": "10967",
+      "X": "225",
+      "Y": "150",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_22"
+    }
+  },
+  "34535": {
+    "_attrs": {
+      "SpriteId": "34535",
+      "ImageFileId": "10967",
+      "X": "300",
+      "Y": "150",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_23"
+    }
+  },
+  "34536": {
+    "_attrs": {
+      "SpriteId": "34536",
+      "ImageFileId": "10967",
+      "X": "375",
+      "Y": "150",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_24"
+    }
+  },
+  "34537": {
+    "_attrs": {
+      "SpriteId": "34537",
+      "ImageFileId": "10967",
+      "X": "0",
+      "Y": "200",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_25"
+    }
+  },
+  "34538": {
+    "_attrs": {
+      "SpriteId": "34538",
+      "ImageFileId": "10967",
+      "X": "75",
+      "Y": "200",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_26"
+    }
+  },
+  "34539": {
+    "_attrs": {
+      "SpriteId": "34539",
+      "ImageFileId": "10967",
+      "X": "150",
+      "Y": "200",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_27"
+    }
+  },
+  "34540": {
+    "_attrs": {
+      "SpriteId": "34540",
+      "ImageFileId": "10967",
+      "X": "225",
+      "Y": "200",
+      "Width": "75",
+      "Height": "50",
+      "SpriteKey": "RocketArtillery_RewardSkin_28"
+    }
+  },
+  "34541": {
+    "_attrs": {
+      "SpriteId": "34541",
+      "ImageFileId": "6934",
+      "X": "643",
+      "Y": "238",
+      "Width": "25",
+      "Height": "27",
+      "SpriteKey": "RocketArtillery_RewardSkin_kit"
+    }
+  },
   "34335": {
     "_attrs": {
       "SpriteId": "34335",

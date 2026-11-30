@@ -23297,5 +23297,51 @@
       "OriginalAnimationId": "86",
       "OriginalSpriteId": "1901"
     }
+  },
+  "1352": {
+    "_attrs": {
+      "SkinId": "1352",
+      "UserId": "591",
+      "ReferenceId": "9",
+      "RootId": "9",
+      "SkinType": "RoomSkin",
+      "SpriteId": "34513",
+      "SpriteType": "1",
+      "ApprovalFlags": "Published",
+      "SkinName": "Silo Payload Artillery Napalm Kicker (S.P.A.N.K.)",
+      "SkinDescription": "When diplomacy fails, this neon-charged artillery bay delivers a stern, high-explosive reminder of who runs the sector. Packed with enough firepower to turn enemy shields into confetti, just pace yourself so you don't run dry right before the weekend finals!",
+      "RequirementString": "",
+      "Flags": "7",
+      "Metadata": "",
+      "SkinSetId": "551",
+      "DateUpdated": "2025-03-04T12:42:37",
+      "RaceId": "0",
+      "AnimationId": "0",
+      "OriginalAnimationId": "0",
+      "OriginalSpriteId": "46"
+    }
+  },
+  "1353": {
+    "_attrs": {
+      "SkinId": "1353",
+      "UserId": "591",
+      "ReferenceId": "9",
+      "RootId": "9",
+      "SkinType": "RoomSkin",
+      "SpriteId": "34513",
+      "SpriteType": "5",
+      "ApprovalFlags": "Published",
+      "SkinName": "Silo Payload Artillery Napalm Kicker (S.P.A.N.K.)",
+      "SkinDescription": "When diplomacy fails, this neon-charged artillery bay delivers a stern, high-explosive reminder of who runs the sector. Packed with enough firepower to turn enemy shields into confetti, just pace yourself so you don't run dry right before the weekend finals!",
+      "RequirementString": "",
+      "Flags": "7",
+      "Metadata": "",
+      "SkinSetId": "551",
+      "DateUpdated": "2025-03-04T12:51:09",
+      "RaceId": "0",
+      "AnimationId": "2525",
+      "OriginalAnimationId": "0",
+      "OriginalSpriteId": "0"
+    }
   }
 }
