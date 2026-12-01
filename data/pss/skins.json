@@ -23302,8 +23302,8 @@
     "_attrs": {
       "SkinId": "1352",
       "UserId": "591",
-      "ReferenceId": "9",
-      "RootId": "9",
+      "ReferenceId": "693",
+      "RootId": "693",
       "SkinType": "RoomSkin",
       "SpriteId": "34513",
       "SpriteType": "1",
@@ -23318,17 +23318,17 @@
       "RaceId": "0",
       "AnimationId": "0",
       "OriginalAnimationId": "0",
-      "OriginalSpriteId": "46"
+      "OriginalSpriteId": "1601"
     }
   },
   "1353": {
     "_attrs": {
       "SkinId": "1353",
       "UserId": "591",
-      "ReferenceId": "9",
-      "RootId": "9",
+      "ReferenceId": "693",
+      "RootId": "693",
       "SkinType": "RoomSkin",
-      "SpriteId": "34513",
+      "SpriteId": "1601",
       "SpriteType": "5",
       "ApprovalFlags": "Published",
       "SkinName": "Silo Payload Artillery Napalm Kicker (S.P.A.N.K.)",
