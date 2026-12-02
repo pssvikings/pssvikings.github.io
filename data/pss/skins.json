@@ -23328,7 +23328,7 @@
       "ReferenceId": "693",
       "RootId": "693",
       "SkinType": "RoomSkin",
-      "SpriteId": "1601",
+      "SpriteId": "34513",
       "SpriteType": "5",
       "ApprovalFlags": "Published",
       "SkinName": "Silo Payload Artillery Napalm Kicker (S.P.A.N.K.)",
@@ -23341,7 +23341,99 @@
       "RaceId": "0",
       "AnimationId": "2525",
       "OriginalAnimationId": "0",
-      "OriginalSpriteId": "0"
+      "OriginalSpriteId": "1601"
+    }
+  },
+  "1354": {
+    "_attrs": {
+      "SkinId": "1354",
+      "UserId": "1232963",
+      "ReferenceId": "130",
+      "RootId": "130",
+      "SkinType": "MissileSkin",
+      "SpriteId": "28251",
+      "SpriteType": "0",
+      "ApprovalFlags": "Published",
+      "SkinName": "Tears of Joy",
+      "SkinDescription": "TREK Artillery Rocket Skin",
+      "RequirementString": "",
+      "Flags": "0",
+      "Metadata": "",
+      "SkinSetId": "551",
+      "DateUpdated": "2000-01-01T00:00:00",
+      "RaceId": "0",
+      "AnimationId": "0",
+      "OriginalAnimationId": "0",
+      "OriginalSpriteId": "19780"
+    }
+  },
+  "1355": {
+    "_attrs": {
+      "SkinId": "1355",
+      "UserId": "1232963",
+      "ReferenceId": "320",
+      "RootId": "320",
+      "SkinType": "MissileSkin",
+      "SpriteId": "28255",
+      "SpriteType": "0",
+      "ApprovalFlags": "Published",
+      "SkinName": "Tears of Aches",
+      "SkinDescription": "TREK Artillery Penetrator Skin",
+      "RequirementString": "",
+      "Flags": "0",
+      "Metadata": "",
+      "SkinSetId": "551",
+      "DateUpdated": "2000-01-01T00:00:00",
+      "RaceId": "0",
+      "AnimationId": "0",
+      "OriginalAnimationId": "0",
+      "OriginalSpriteId": "1575"
+    }
+  },
+  "1356": {
+    "_attrs": {
+      "SkinId": "1356",
+      "UserId": "1232963",
+      "ReferenceId": "199",
+      "RootId": "199",
+      "SkinType": "MissileSkin",
+      "SpriteId": "28261",
+      "SpriteType": "0",
+      "ApprovalFlags": "Published",
+      "SkinName": "Tears of Disbelief",
+      "SkinDescription": "TREK Artillery Javelin Skin",
+      "RequirementString": "",
+      "Flags": "0",
+      "Metadata": "",
+      "SkinSetId": "551",
+      "DateUpdated": "2000-01-01T00:00:00",
+      "RaceId": "0",
+      "AnimationId": "0",
+      "OriginalAnimationId": "0",
+      "OriginalSpriteId": "9801"
+    }
+  },
+  "1357": {
+    "_attrs": {
+      "SkinId": "1357",
+      "UserId": "1232963",
+      "ReferenceId": "328",
+      "RootId": "328",
+      "SkinType": "MissileSkin",
+      "SpriteId": "28261",
+      "SpriteType": "0",
+      "ApprovalFlags": "Published",
+      "SkinName": "Tears of Disbelief",
+      "SkinDescription": "TREK Artillery Tracker Skin",
+      "RequirementString": "",
+      "Flags": "0",
+      "Metadata": "",
+      "SkinSetId": "551",
+      "DateUpdated": "2000-01-01T00:00:00",
+      "RaceId": "0",
+      "AnimationId": "0",
+      "OriginalAnimationId": "0",
+      "OriginalSpriteId": "23238"
     }
   }
 }

@@ -360238,6 +360238,17 @@
       "SpriteKey": "RocketArtillery_RewardSkin_kit"
     }
   },
+  "34542": {
+    "_attrs": {
+      "SpriteId": "34542",
+      "ImageFileId": "10968",
+      "X": "0",
+      "Y": "0",
+      "Width": "354",
+      "Height": "35",
+      "SpriteKey": "Subtitle_2027"
+    }
+  },
   "34335": {
     "_attrs": {
       "SpriteId": "34335",
