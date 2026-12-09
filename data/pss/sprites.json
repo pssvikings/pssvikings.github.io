@@ -360249,6 +360249,50 @@
       "SpriteKey": "Subtitle_2027"
     }
   },
+  "34543": {
+    "_attrs": {
+      "SpriteId": "34543",
+      "ImageFileId": "10969",
+      "X": "0",
+      "Y": "1",
+      "Width": "30",
+      "Height": "16",
+      "SpriteKey": "CHSantaHead"
+    }
+  },
+  "34544": {
+    "_attrs": {
+      "SpriteId": "34544",
+      "ImageFileId": "10969",
+      "X": "30",
+      "Y": "1",
+      "Width": "30",
+      "Height": "16",
+      "SpriteKey": "CHSantaHeadActive"
+    }
+  },
+  "34545": {
+    "_attrs": {
+      "SpriteId": "34545",
+      "ImageFileId": "10970",
+      "X": "0",
+      "Y": "1",
+      "Width": "30",
+      "Height": "12",
+      "SpriteKey": "CHSantaBody"
+    }
+  },
+  "34546": {
+    "_attrs": {
+      "SpriteId": "34546",
+      "ImageFileId": "10970",
+      "X": "30",
+      "Y": "1",
+      "Width": "30",
+      "Height": "12",
+      "SpriteKey": "CHSantaBodyActive"
+    }
+  },
   "34335": {
     "_attrs": {
       "SpriteId": "34335",
@@ -361314,6 +361358,61 @@
       "Width": "22",
       "Height": "21",
       "SpriteKey": "ChatChannelListDark"
+    }
+  },
+  "34547": {
+    "_attrs": {
+      "SpriteId": "34547",
+      "ImageFileId": "10971",
+      "X": "0",
+      "Y": "1",
+      "Width": "30",
+      "Height": "3",
+      "SpriteKey": "CHSantaLeg"
+    }
+  },
+  "34548": {
+    "_attrs": {
+      "SpriteId": "34548",
+      "ImageFileId": "10971",
+      "X": "30",
+      "Y": "1",
+      "Width": "30",
+      "Height": "3",
+      "SpriteKey": "CHSantaLegActive"
+    }
+  },
+  "34549": {
+    "_attrs": {
+      "SpriteId": "34549",
+      "ImageFileId": "10972",
+      "X": "0",
+      "Y": "0",
+      "Width": "135",
+      "Height": "195",
+      "SpriteKey": "CHSantaProfile"
+    }
+  },
+  "34550": {
+    "_attrs": {
+      "SpriteId": "34550",
+      "ImageFileId": "10973",
+      "X": "0",
+      "Y": "0",
+      "Width": "542",
+      "Height": "289",
+      "SpriteKey": "BankPromoCHSanta_bg"
+    }
+  },
+  "34551": {
+    "_attrs": {
+      "SpriteId": "34551",
+      "ImageFileId": "10973",
+      "X": "4",
+      "Y": "294",
+      "Width": "534",
+      "Height": "244",
+      "SpriteKey": "BankPromoCHSanta"
     }
   }
 }

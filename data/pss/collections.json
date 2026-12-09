@@ -486,7 +486,7 @@
       "MinCombo": "4",
       "MaxCombo": "8",
       "EnhancementType": "CastAbilitySkill",
-      "BaseEnhancementValue": "8",
+      "BaseEnhancementValue": "10",
       "Flags": "0",
       "CollectionType": "Character",
       "CollectionDescription": "You don't want to be on this naughty list.",

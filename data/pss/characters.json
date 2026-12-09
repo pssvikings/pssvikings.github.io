@@ -56710,5 +56710,107 @@
         }
       ]
     }
+  },
+  "587": {
+    "_attrs": {
+      "CharacterDesignId": "587",
+      "CharacterDesignName": "Silly Santa",
+      "CharacterHeadPartId": "2578",
+      "CharacterBodyPartId": "2",
+      "GenderType": "Male",
+      "RaceType": "White",
+      "Hp": "4",
+      "Pilot": "0",
+      "Attack": "1.5",
+      "FireResistance": "0",
+      "Repair": "1",
+      "Weapon": "1",
+      "Science": "1",
+      "Engine": "1",
+      "Research": "1",
+      "Level": "1",
+      "WalkingSpeed": "1",
+      "MinShipLevel": "1",
+      "FinalHp": "11",
+      "FinalPilot": "22",
+      "FinalAttack": "2.5",
+      "FinalRepair": "2.5",
+      "FinalWeapon": "8",
+      "FinalScience": "22",
+      "FinalEngine": "7",
+      "FinalResearch": "5",
+      "CharacterLegPartId": "2580",
+      "Rarity": "Special",
+      "ProgressionType": "Linear",
+      "CharacterDesignDescription": "A baby brother? That's a new one!",
+      "XpRequirementScale": "1",
+      "MaxCharacterLevel": "40",
+      "SpecialAbilityType": "DamageToSameRoomCharacters",
+      "SpecialAbilityArgument": "2",
+      "SpecialAbilityFinalArgument": "8",
+      "ProfileSpriteId": "34549",
+      "RunSpeed": "2",
+      "TrainingCapacity": "100",
+      "EquipmentMask": "12",
+      "SpeechVoice": "",
+      "SpeechPhrases": "",
+      "SpeechRate": "1",
+      "SpeechPitch": "1",
+      "Flags": "3",
+      "RootCharacterDesignId": "587",
+      "MaxCount": "0",
+      "Tags": "",
+      "BoostValuesString": "6,4,0",
+      "Metadata": "{\"CharacterAttackType\":\"Ranged\",\"WeaponSpriteId\":\"7668\"}",
+      "TapSoundFileId": "5772",
+      "ActionSoundFileId": "5772",
+      "CollectionDesignId": "35"
+    },
+    "CharacterParts": {
+      "CharacterPart": [
+        {
+          "_attrs": {
+            "CharacterPartId": "2578",
+            "CharacterPartName": "CHSantaHead",
+            "CharacterPartType": "Head",
+            "StandardSpriteId": "34543",
+            "Flags": "0",
+            "StandardFileId": "0",
+            "ActionFileId": "0",
+            "StandardBorderFileId": "0",
+            "ActionBorderFileId": "0",
+            "ActionSpriteId": "34544"
+          }
+        },
+        {
+          "_attrs": {
+            "CharacterPartId": "2",
+            "CharacterPartName": "characterAsianFemale1Body",
+            "CharacterPartType": "Body",
+            "StandardSpriteId": "370",
+            "Flags": "0",
+            "StandardFileId": "0",
+            "ActionFileId": "0",
+            "StandardBorderFileId": "0",
+            "ActionBorderFileId": "0",
+            "ActionSpriteId": "371"
+          }
+        },
+        {
+          "_attrs": {
+            "CharacterPartId": "2580",
+            "CharacterPartName": "CHSantaLeg",
+            "CharacterPartType": "Leg",
+            "StandardSpriteId": "34547",
+            "Flags": "0",
+            "StandardFileId": "0",
+            "ActionFileId": "0",
+            "StandardBorderFileId": "0",
+            "ActionBorderFileId": "0",
+            "ActionSpriteId": "34548"
+          }
+        }
+      ]
+    }
   }
 }
