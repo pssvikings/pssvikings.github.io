@@ -56716,7 +56716,7 @@
       "CharacterDesignId": "587",
       "CharacterDesignName": "Silly Santa",
       "CharacterHeadPartId": "2578",
-      "CharacterBodyPartId": "2",
+      "CharacterBodyPartId": "2579",
       "GenderType": "Male",
       "RaceType": "White",
       "Hp": "4",
@@ -56784,16 +56784,16 @@
         },
         {
           "_attrs": {
-            "CharacterPartId": "2",
-            "CharacterPartName": "characterAsianFemale1Body",
+            "CharacterPartId": "2579",
+            "CharacterPartName": "CHSantaBody",
             "CharacterPartType": "Body",
-            "StandardSpriteId": "370",
+            "StandardSpriteId": "34545",
             "Flags": "0",
             "StandardFileId": "0",
             "ActionFileId": "0",
             "StandardBorderFileId": "0",
             "ActionBorderFileId": "0",
-            "ActionSpriteId": "371"
+            "ActionSpriteId": "34546"
           }
         },
         {
