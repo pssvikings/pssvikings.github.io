@@ -283,11 +283,11 @@
     "_attrs": {
       "MissileDesignId": "8",
       "MissileDesignName": "Plasma Bolt",
-      "SystemDamage": "3",
+      "SystemDamage": "2.5",
       "HullDamage": "0",
       "StunLength": "0",
       "EMPLength": "0",
-      "CharacterDamage": "3",
+      "CharacterDamage": "2",
       "FireLength": "0",
       "BreachChance": "0",
       "MissileType": "Laser",

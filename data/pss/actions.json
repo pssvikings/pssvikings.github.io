@@ -1918,5 +1918,25 @@
       "RoomCategoryType": "None",
       "ConditionParameterArgument": "0"
     }
+  },
+  "122": {
+    "_attrs": {
+      "ActionTypeId": "122",
+      "ActionTypeName": "Target Random Friendly Room",
+      "RoomType": "None",
+      "ActionTypeCategory": "Target",
+      "ActionTypeKey": "TargetRandomFriendlyRoom",
+      "ActionTypeParameterValue": "0",
+      "ActionTypeDescription": "Sets current target to a valid random friendly room",
+      "ActionTypeParameterRelativity": "None",
+      "ImageSpriteId": "4",
+      "ConditionTypeCategory": "YourShip",
+      "ConditionTypeParameter": "None",
+      "ColorString": "",
+      "RequiredResearchDesignId": "0",
+      "OrderIndex": "0",
+      "RoomCategoryType": "None",
+      "ConditionParameterArgument": "0"
+    }
   }
 }

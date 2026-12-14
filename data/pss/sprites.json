@@ -361414,5 +361414,16 @@
       "Height": "244",
       "SpriteKey": "BankPromoCHSanta"
     }
+  },
+  "34552": {
+    "_attrs": {
+      "SpriteId": "34552",
+      "ImageFileId": "10974",
+      "X": "0",
+      "Y": "0",
+      "Width": "114",
+      "Height": "163",
+      "SpriteKey": "WhatsNewArt_Xmas"
+    }
   }
 }
